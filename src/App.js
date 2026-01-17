@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { 
   Plus, Trash2, Edit3, CheckCircle2, Circle, Clock, ShoppingCart, 
   Mic, MicOff, ChevronLeft, ChevronRight, ListTodo, Bell, Flag, 
-  Settings, Calendar as CalendarIcon, X
+  Settings, Calendar as CalendarIcon, X,AlertCircle
 } from 'lucide-react';
 
 // --- 配置與常數 ---
